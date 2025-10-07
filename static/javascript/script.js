@@ -30,3 +30,9 @@ function convertCurrency() {
 
 
 convertBtn.addEventListener("click", convertCurrency);
+
+
+
+countrylist={
+  
+}
